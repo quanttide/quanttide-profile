@@ -106,3 +106,6 @@
 [submodule "domains/game"]
 	path = domains/game
 	url = https://github.com/quanttide/quanttide-profile-of-game-development.git
+[submodule "domains/language"]
+	path = domains/language
+	url = https://github.com/quanttide/quanttide-profile-of-pragmatic-engineering.git

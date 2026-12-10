@@ -38,6 +38,7 @@ quanttide-profile/
 │   ├── human            → 人力资源档案（quanttide-profile-of-human-resources）
 │   ├── innov            → 创新管理档案（quanttide-profile-of-innovation-management）
 │   ├── knowl            → 知识工程档案（quanttide-profile-of-knowledge-engineering）
+│   ├── language         → 语用工程档案（quanttide-profile-of-pragmatic-engineering）
 │   ├── legal-affairs    → 法务档案（quanttide-profile-of-legal-affairs）
 │   ├── media            → 新媒体档案（quanttide-profile-of-social-media）
 │   ├── market           → 营销管理档案（quanttide-profile-of-market-management）
